@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - School Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SCHOOL MANAGEMENT SYSTEM</h1>
+        <p>SERVICE BEFORE SELF</p>
+    </header>
+
+    <div class="container">
+        <div class="card login-box">
+            <h2>Admin Login</h2>
+
+            <!--
+                Maps to Python login variables: ul (username) and pwd (password).
+                When connecting to a Python backend (e.g., Flask), change action="/login" and method="post".
+            -->
+            <form action="dashboard.html" method="get">
+                <div class="form-group">
+                    <label for="ul">User Name</label>
+                    <input type="text" id="ul" name="ul" placeholder="Enter user name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="pwd">Password</label>
+                    <input type="password" id="pwd" name="pwd" placeholder="Enter the password" required>
+                </div>
+
+                <button type="submit" class="btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        School Management System &bull; Service Before Self
+    </footer>
+
+</body>
+</html>

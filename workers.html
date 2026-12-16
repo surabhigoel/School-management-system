@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workers - School Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SCHOOL MANAGEMENT SYSTEM</h1>
+        <p>SERVICE BEFORE SELF</p>
+    </header>
+
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="workers.html" class="active">Workers</a>
+        <a href="index.html">Exit / Logout</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Choice 3: Registering Worker details -->
+        <div class="card" id="register">
+            <h2>Register Worker Details</h2>
+            <!-- Maps to worker_details(w_name, workerid, post, dateofjoining) -->
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="w_name">Worker Name</label>
+                    <input type="text" id="w_name" name="w_name" maxlength="20" placeholder="Enter Worker Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="workerid">Worker ID</label>
+                    <input type="number" id="workerid" name="workerid" max="999" placeholder="Enter Worker id" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="post">Type of Work (Post)</label>
+                    <input type="text" id="post" name="post" maxlength="30" placeholder="Enter type of work" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateofjoining">Date of Joining</label>
+                    <input type="date" id="dateofjoining" name="dateofjoining" required>
+                </div>
+
+                <button type="submit" class="btn">Register Worker</button>
+            </form>
+        </div>
+
+        <!-- Choice 9: Worker detail (Search by name) -->
+        <div class="card" id="search">
+            <h2>Search Worker Detail</h2>
+            <form action="#" method="get" class="search-form">
+                <input type="text" name="w_name" maxlength="20" placeholder="Enter worker name to search" required>
+                <button type="submit" class="btn">Search</button>
+            </form>
+        </div>
+
+        <!-- Choice 6: Total worker details -->
+        <div class="card" id="records">
+            <h2>Total Worker Details</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Worker Name (w_name)</th>
+                        <th>Worker ID (workerid)</th>
+                        <th>Post (post)</th>
+                        <th>Date of Joining (dateofjoining)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample rows; replace with database records from MySQL -->
+                    <tr>
+                        <td>Ramesh Singh</td>
+                        <td>201</td>
+                        <td>Security Guard</td>
+                        <td>2019-03-10</td>
+                    </tr>
+                    <tr>
+                        <td>Suresh Yadav</td>
+                        <td>202</td>
+                        <td>Maintenance</td>
+                        <td>2022-01-20</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <footer>
+        School Management System &bull; Service Before Self
+    </footer>
+
+</body>
+</html>

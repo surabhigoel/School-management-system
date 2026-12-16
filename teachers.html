@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teachers - School Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SCHOOL MANAGEMENT SYSTEM</h1>
+        <p>SERVICE BEFORE SELF</p>
+    </header>
+
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="teachers.html" class="active">Teachers</a>
+        <a href="workers.html">Workers</a>
+        <a href="index.html">Exit / Logout</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Choice 2: Registering Teacher details -->
+        <div class="card" id="register">
+            <h2>Register Teacher Details</h2>
+            <!-- Maps to teacher_details(t_name, staffid, t_subject, dateofjoining) -->
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="t_name">Teacher Name</label>
+                    <input type="text" id="t_name" name="t_name" maxlength="20" placeholder="Enter Teacher Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="staffid">Staff ID</label>
+                    <input type="number" id="staffid" name="staffid" max="999" placeholder="Enter staffid" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="t_subject">Subject</label>
+                    <input type="text" id="t_subject" name="t_subject" maxlength="30" placeholder="Enter the Subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateofjoining">Date of Joining</label>
+                    <input type="date" id="dateofjoining" name="dateofjoining" required>
+                </div>
+
+                <button type="submit" class="btn">Register Teacher</button>
+            </form>
+        </div>
+
+        <!-- Choice 8: Teacher detail (Search by name) -->
+        <div class="card" id="search">
+            <h2>Search Teacher Detail</h2>
+            <form action="#" method="get" class="search-form">
+                <input type="text" name="t_name" maxlength="20" placeholder="Enter teacher name to search" required>
+                <button type="submit" class="btn">Search</button>
+            </form>
+        </div>
+
+        <!-- Choice 5: Total Teacher details -->
+        <div class="card" id="records">
+            <h2>Total Teacher Details</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Teacher Name (t_name)</th>
+                        <th>Staff ID (staffid)</th>
+                        <th>Subject (t_subject)</th>
+                        <th>Date of Joining (dateofjoining)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample rows; replace with database records from MySQL -->
+                    <tr>
+                        <td>Rajesh Kumar</td>
+                        <td>101</td>
+                        <td>Computer Science</td>
+                        <td>2020-07-01</td>
+                    </tr>
+                    <tr>
+                        <td>Meera Nair</td>
+                        <td>102</td>
+                        <td>Mathematics</td>
+                        <td>2021-04-15</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <footer>
+        School Management System &bull; Service Before Self
+    </footer>
+
+</body>
+</html>

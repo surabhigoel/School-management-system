@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students - School Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SCHOOL MANAGEMENT SYSTEM</h1>
+        <p>SERVICE BEFORE SELF</p>
+    </header>
+
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="students.html" class="active">Students</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="workers.html">Workers</a>
+        <a href="index.html">Exit / Logout</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Choice 1: Registering Student details -->
+        <div class="card" id="register">
+            <h2>Register Student Details</h2>
+            <!-- Maps to student_details(s_name, s_section, s_class, s_admno) -->
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="s_name">Student Name</label>
+                    <input type="text" id="s_name" name="s_name" maxlength="20" placeholder="Enter Student Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="s_section">Section</label>
+                    <input type="text" id="s_section" name="s_section" maxlength="3" placeholder="Enter section (e.g. A)" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="s_class">Class</label>
+                    <input type="text" id="s_class" name="s_class" maxlength="30" placeholder="Enter the Class (e.g. 12)" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="s_admno">Admission No.</label>
+                    <input type="number" id="s_admno" name="s_admno" placeholder="Enter admno" required>
+                </div>
+
+                <button type="submit" class="btn">Register Student</button>
+            </form>
+        </div>
+
+        <!-- Choice 7: Student detail (Search by name) -->
+        <div class="card" id="search">
+            <h2>Search Student Detail</h2>
+            <form action="#" method="get" class="search-form">
+                <input type="text" name="s_name" maxlength="20" placeholder="Enter student name to search" required>
+                <button type="submit" class="btn">Search</button>
+            </form>
+        </div>
+
+        <!-- Choice 4: Total Student details -->
+        <div class="card" id="records">
+            <h2>Total Student Details</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name (s_name)</th>
+                        <th>Section (s_section)</th>
+                        <th>Class (s_class)</th>
+                        <th>Admission No. (s_admno)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample rows; replace with database records from MySQL -->
+                    <tr>
+                        <td>Aarav Sharma</td>
+                        <td>A</td>
+                        <td>12</td>
+                        <td>1001</td>
+                    </tr>
+                    <tr>
+                        <td>Priya Verma</td>
+                        <td>B</td>
+                        <td>11</td>
+                        <td>1002</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <footer>
+        School Management System &bull; Service Before Self
+    </footer>
+
+</body>
+</html>
